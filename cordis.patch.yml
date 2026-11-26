@@ -1,0 +1,4 @@
+# 用同 id 覆盖 core 的 schedule 行：宿主半边换成打过模型补丁的副本。
+- insert:
+    - id: schedule
+      name: dsh-schedule-workspace
